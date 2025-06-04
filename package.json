@@ -18,7 +18,7 @@
     "@iconify-json/ph": "^1.2.2",
     "@iconify-json/simple-icons": "^1.2.24",
     "@nuxt/eslint": "^1.0.1",
-    "@nuxt/fonts": "^0.10.3",
+    "@nuxt/fonts": "^0.11.4",
     "@nuxt/icon": "^1.10.3",
     "@nuxthub/core": "^0.8.17",
     "@nuxtjs/prismic": "^4.0.1",
@@ -27,9 +27,9 @@
     "@tailwindcss/typography": "^0.5.16",
     "concurrently": "^9.1.2",
     "eslint": "^9.20.1",
-    "nuxt": "^3.15.4",
+    "nuxt": "^3.17.5",
     "slice-machine-ui": "^2.12.3",
-    "wrangler": "^3.108.1"
+    "wrangler": "^4.19.1"
   },
   "dependencies": {
     "gsap": "^3.12.7"
